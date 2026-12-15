@@ -197,7 +197,7 @@
                         "country":  "china",
                         "section":  "atividade",
                         "file":  "reports/china/atividade/CN_Atividade.html",
-                        "updated":  "2026-11-16 07:22"
+                        "updated":  "2026-12-15 07:19"
                     },
                     {
                         "id":  "cn_pmi",
@@ -269,7 +269,7 @@
                         "country":  "eua",
                         "section":  "inflacao",
                         "file":  "reports/us/inflacao/US_PPI_BLS.html",
-                        "updated":  "2026-11-13 10:32"
+                        "updated":  "2026-12-15 10:32"
                     }
                 ],
     "centralBanks":  [

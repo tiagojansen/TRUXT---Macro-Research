@@ -157,7 +157,7 @@
                         "country":  "eua",
                         "section":  "inflacao",
                         "file":  "reports/us/inflacao/US_PCE_Deflator_BEA.html",
-                        "updated":  "2026-12-22 18:10"
+                        "updated":  "2026-12-23 10:34"
                     },
                     {
                         "id":  "us_real_pce",
@@ -165,7 +165,7 @@
                         "country":  "eua",
                         "section":  "inflacao",
                         "file":  "reports/us/inflacao/US_Real_PCE_BEA.html",
-                        "updated":  "2026-12-22 18:12"
+                        "updated":  "2026-12-23 10:44"
                     },
                     {
                         "id":  "us_factory_orders",

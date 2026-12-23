@@ -165,7 +165,7 @@
                         "country":  "eua",
                         "section":  "inflacao",
                         "file":  "reports/us/inflacao/US_Real_PCE_BEA.html",
-                        "updated":  "2026-12-23 10:44"
+                        "updated":  "2026-12-23 11:55"
                     },
                     {
                         "id":  "us_factory_orders",
@@ -269,7 +269,7 @@
                         "country":  "eua",
                         "section":  "inflacao",
                         "file":  "reports/us/inflacao/US_PPI_BLS.html",
-                        "updated":  "2026-12-22 18:34"
+                        "updated":  "2026-12-23 11:57"
                     }
                 ],
     "centralBanks":  [

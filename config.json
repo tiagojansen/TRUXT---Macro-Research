@@ -61,7 +61,7 @@
                         "country":  "brasil",
                         "section":  "atividade",
                         "file":  "reports/brasil/atividade/PNAD.html",
-                        "updated":  "2026-12-16 18:16"
+                        "updated":  "2026-12-29 09:02"
                     },
                     {
                         "id":  "caged",
@@ -181,7 +181,7 @@
                         "country":  "eua",
                         "section":  "atividade",
                         "file":  "reports/us/atividade/US_JOLTS_BLS.html",
-                        "updated":  "2026-12-28 15:20"
+                        "updated":  "2026-12-28 16:14"
                     },
                     {
                         "id":  "cn_inflation",
@@ -245,7 +245,7 @@
                         "country":  "eua",
                         "section":  "atividade",
                         "file":  "reports/us/atividade/US_Payroll_BLS.html",
-                        "updated":  "2026-12-28 14:49"
+                        "updated":  "2026-12-28 16:15"
                     },
                     {
                         "id":  "us_gdp_bea",

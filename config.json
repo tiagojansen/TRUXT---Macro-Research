@@ -125,7 +125,7 @@
                         "country":  "brasil",
                         "section":  "fiscal",
                         "file":  "reports/brasil/fiscal/primario_setor_publico.html",
-                        "updated":  "2026-12-30 08:34"
+                        "updated":  "2026-12-30 08:56"
                     },
                     {
                         "id":  "prim_governo_central",
@@ -173,7 +173,7 @@
                         "country":  "eua",
                         "section":  "atividade",
                         "file":  "reports/us/atividade/Factory-Orders.html",
-                        "updated":  "2026-12-03 12:10"
+                        "updated":  "2026-12-30 10:21"
                     },
                     {
                         "id":  "us_jolts",
